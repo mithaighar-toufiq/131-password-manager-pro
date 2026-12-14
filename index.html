@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#131 Password Manager Pro — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="60" height="60" viewBox="0 0 64 64"><rect x="12" y="28" width="40" height="30" rx="6" fill="#35c4a0"/><path d="M20 28v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#e6ebf2" stroke-width="5"/><circle cx="32" cy="41" r="5" fill="#04241b"/><rect x="30" y="43" width="4" height="8" fill="#04241b"/></svg>
+<div><span class="badge">#131 · Intermediate</span><h1>Password Manager Pro</h1><div>AES-GCM encrypted vault, unlocked only by your master password.</div></div>
+</header>
+<main>
+<p class="note"><b>How it works:</b> your master password is never stored or sent anywhere. It derives an AES-GCM key (PBKDF2, 150k iterations) that encrypts the whole vault in this browser's localStorage. <b>If you forget the master password, the vault cannot be recovered</b> — export an encrypted backup.</p>
+<div id="app"></div>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
